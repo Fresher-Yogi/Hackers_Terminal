@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Hacker's Terminal </title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            background-color: rgb(0, 0, 0);
+            color: green;
+            font-family: "Orbitron";
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10rem;
+        }
+
+        p {
+            /* font-family: "Fira Code", monospace; */
+            /* font-family: "Anonymous Pro", monospace; */
+            font-weight: 700;
+            /* font-style: normal; */
+            /* font-optical-sizing: auto; */
+            font-size: 1.3rem;
+            text-align: center;
+            padding: 5px 0px 5px 43vw;
+            display: inline-block;
+            /* background-color: red; */
+            margin: 10px;
+        }
+
+        span {
+            font-size: 2.8rem;
+            text-align: center;
+            /* background-color: aqua; */
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>You are in a LOOP!!!!! , It's Hacker's Terminal </h1>
+    <div class="container">
+
+    </div>
+
+
+
+    <script>
+
+        let container = document.querySelector('.container');
+        let RandomNum = Math.ceil(Math.random() * 7);
+        console.log(RandomNum);
+
+
+        setTimeout(() => {
+            let p = document.createElement("p");
+            p.innerText = "Intializing Hacking.";
+            container.prepend(p);
+            console.log(p);
+        }, RandomNum * 1000);
+
+
+        let string = document.createElement("span");
+
+        setTimeout(() => {
+            setInterval(() => {
+                string.innerText += '.';
+                // console.log();
+                if (string.innerText.length > 3) {
+                    string.innerText = '';
+                }
+            }, 200);
+            container.append(string);
+        }, RandomNum * 1000);
+
+
+
+        setTimeout(() => {
+            let p = document.createElement("p");
+            p.innerText = "Reading Your Files.";
+            container.append(p);
+            console.log(p);
+        }, RandomNum * 1600);
+
+
+        setTimeout(() => {
+            setInterval(() => {
+                string.innerText += '.';
+                // console.log();
+                if (string.innerText.length > 3) {
+                    string.innerText = '';
+                }
+            }, 200);
+            container.append(string);
+        }, RandomNum * 1600);
+
+
+
+        setTimeout(() => {
+            let p = document.createElement("p");
+            p.innerText = "Password files Detected.";
+            container.append(p);
+            console.log(p);
+        }, RandomNum * 2000);
+
+
+         setTimeout(() => {
+            setInterval(() => {
+                string.innerText += '.';
+                // console.log();
+                if (string.innerText.length > 3) {
+                    string.innerText = '';
+                }
+            }, 200);
+            container.append(string);
+        }, RandomNum * 2000);
+
+
+
+        setTimeout(() => {
+            let p = document.createElement("p");
+            p.innerText = "Sending all passwords and personal files to Server.";
+            container.append(p);
+            console.log(p);
+        }, RandomNum * 2500);
+
+
+
+         setTimeout(() => {
+            setInterval(() => {
+                string.innerText += '.';
+                // console.log();
+                if (string.innerText.length > 3) {
+                    string.innerText = '';
+                }
+            }, 200);
+            container.append(string);
+        }, RandomNum * 2500);
+
+
+
+        setTimeout(() => {
+            let p1 = document.createElement("p");
+            p1.innerText = "Cleaning up";
+            container.append(p1);
+            console.log(p1);
+        }, RandomNum * 3000);
+
+
+
+ setTimeout(() => {
+            setInterval(() => {
+                string.innerText += '.';
+                // console.log();
+                if (string.innerText.length > 3) {
+                    string.innerText = '';
+                }
+            }, 200);
+            container.append(string);
+        }, RandomNum * 3000);
+
+
+    </script>
+
+
+</body>
+
+</html>
